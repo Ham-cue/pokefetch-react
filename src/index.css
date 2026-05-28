@@ -1,0 +1,49 @@
+@font-face { 
+  font-family: Font;
+  src: url('assets/CarveCraft-Two.ttf')
+}
+
+body{
+  background-color: hsl(0, 100%, 50%);
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+h1{
+  font-family: Font;
+  color: hsl(0, 0%, 100%);
+}
+
+.Bar{
+  font-family: Font;
+  font-size: 40px;
+  color: hsl(236, 100%, 23%);
+  height: 40px;
+}
+
+button{
+  font-family: Font;
+  font-size: 30px;
+}
+button:hover{
+  cursor: pointer;
+}
+
+.DropD{
+  font-family: Font;
+  background-color: hsl(64, 100%, 50%);
+  font-size: 30px;
+}
+
+.DropD:hover{
+  cursor: pointer;
+}
+
+.Pic{
+  border: 5px black solid;
+  border-radius: 5px;
+  background-color: black;
+  width: 25vw;
+  height: 25vw;
+}
